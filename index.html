@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Punjabi Nation — North Indian & Punjabi restaurant on GST Road, Guindy, Chennai (near Hablis Hotel). Tandoori chicken, butter chicken, dal makhani, garlic naan, biryani, and lassi. Open daily 11:30 AM – 4 PM & 6 PM – 11:30 PM." />
+  <meta name="theme-color" content="#5F1317" />
+
+  <!-- Brand Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235F1317'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23D69A32' stroke-width='2.4'/%3E%3Cpath d='M32 14 L50 32 L32 50 L14 32 Z' fill='none' stroke='%23D69A32' stroke-width='2'/%3E%3Cpath d='M32 20 L39 32 L32 44 L25 32 Z' fill='%23D69A32'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%235F1317'/%3E%3C/svg%3E" />
+
+  <!-- Social Preview -->
+  <meta property="og:type" content="restaurant.restaurant" />
+  <meta property="og:title" content="Punjabi Nation — Guindy, Chennai" />
+  <meta property="og:description" content="North Indian &amp; Punjabi restaurant at No. 15, GST Road, Guindy (near Hablis Hotel). Open daily 11:30 AM – 4 PM &amp; 6 PM – 11:30 PM." />
+  <meta property="og:image" content="assets/hero-feast.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Punjabi Nation — Guindy, Chennai" />
+  <meta name="twitter:description" content="Tandoor, North Indian curries, naan, biryani, and lassi on GST Road, Guindy." />
+
+  <title>Punjabi Nation — Guindy, Chennai</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Punjabi Nation",
+    "servesCuisine": ["Punjabi", "North Indian", "Mughlai", "Chinese"],
+    "priceRange": "₹₹",
+    "telephone": "+91-44-42609171",
+    "image": "assets/hero-feast.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 15, Grand Southern Trunk Road, Guindy Industrial Estate, near Hablis Hotel",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600032",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "11:30",
+        "closes": "16:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "18:00",
+        "closes": "23:30"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Punjabi Nation Home">
+        <svg class="brand-mark" viewBox="0 0 44 44" width="36" height="36" aria-hidden="true">
+          <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.4" />
+          <path d="M22 9 L35 22 L22 35 L9 22 Z" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M22 14 L26 22 L22 30 L18 22 Z" fill="currentColor" />
+          <circle cx="22" cy="22" r="2" fill="var(--brand-mark-core, #5F1317)" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Punjabi Nation</span>
+          <span class="brand-sub">Guindy, Chennai</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#featured">Dishes</a>
+        <a href="#menu">Menu</a>
+        <a href="#groups">Groups</a>
+        <a href="#story">Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#ratings">Ratings</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-gold btn-sm header-cta" type="button" data-open-booking>Book a Table</button>
+        <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <aside class="mobile-drawer-panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer-head">
+        <span class="brand-name">Punjabi Nation</span>
+        <button class="icon-close" type="button" data-close-drawer aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="drawer-status-wrap">
+        <span class="live-status" data-live-status>
+          <span class="status-dot"></span>
+          <span class="status-text">Checking hours…</span>
+        </span>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="#featured" data-close-drawer>Popular Dishes</a>
+        <a href="#menu" data-close-drawer>Menu</a>
+        <a href="#groups" data-close-drawer>Groups &amp; Takeaway</a>
+        <a href="#story" data-close-drawer>Our Story</a>
+        <a href="#gallery" data-close-drawer>Gallery</a>
+        <a href="#ratings" data-close-drawer>Ratings</a>
+        <a href="#contact" data-close-drawer>Contact &amp; Directions</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <button class="btn btn-gold btn-block" type="button" data-open-booking data-close-drawer>Book a Table</button>
+        <a class="btn btn-outline-light btn-block" href="tel:+919840594433">Call +91 98405 94433</a>
+        <a class="btn btn-outline-light btn-block" href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032" target="_blank" rel="noopener noreferrer">Get Directions</a>
+      </div>
+      <p class="mobile-drawer-meta">
+        No. 15, GST Road, Guindy, Chennai 600032<br />
+        <a href="tel:+914442609171">+91 44 4260 9171</a>
+      </p>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section (Video strictly landscape-only; portrait stays identical to static image) -->
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img
+          src="assets/hero-feast.jpg"
+          alt="Punjabi dishes including butter chicken, tandoori chicken, garlic naan, dal makhani, and lassi"
+          class="hero-img"
+          id="hero-parallax-img"
+          width="1344"
+          height="756"
+          fetchpriority="high"
+        />
+        <video
+          class="hero-video"
+          id="hero-video"
+          data-src="gemini_generated_video_45d06df7.webm"
+          poster="assets/hero-feast.jpg"
+          muted
+          loop
+          playsinline
+          preload="none"
+          aria-hidden="true"
+        ></video>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-eyebrow-row">
+              <p class="eyebrow eyebrow-gold">GST Road, Guindy, Chennai</p>
+              <span class="live-status" data-live-status aria-live="polite">
+                <span class="status-dot"></span>
+                <span class="status-text">Open daily</span>
+              </span>
+            </div>
+
+            <h1 class="hero-title">
+              Warmth of Punjab,<br />
+              <em>fired fresh</em> in Chennai.
+            </h1>
+            <p class="hero-subtitle">
+              Tandoori chicken, butter chicken, dal makhani, garlic naan, and Punjabi lassi — served on GST Road near Hablis Hotel since around 2010.
+            </p>
+
+            <div class="hero-ctas">
+              <a class="btn btn-gold" href="#menu">View Menu</a>
+              <button class="btn btn-cream" type="button" data-open-booking>Book a Table</button>
+              <a
+                class="btn btn-outline-light"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Get Directions</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Landscape-only Contact button positioned directly over the hero video mark -->
+        <a class="btn btn-gold btn-sm hero-contact-pin" href="#contact">Contact</a>
+      </div>
+
+      <div class="hero-meta-bar">
+        <div class="container hero-meta-grid">
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Hours</span>
+            <span class="hero-meta-val">11:30 AM – 4 PM &middot; 6 PM – 11:30 PM</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Landmark</span>
+            <span class="hero-meta-val">Near Hablis Hotel &amp; Guindy Metro</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Phone</span>
+            <span class="hero-meta-val"><a href="tel:+914442609171">+91 44 4260 9171</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="phulkari-rule" aria-hidden="true"></div>
+
+    <!-- Full-Width Promotional Offers Carousel (Leftward sliding track, dots below) -->
+    <section
+      class="promo-carousel"
+      id="offers"
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="Current offers and highlights"
+      tabindex="0"
+    >
+      <div class="promo-viewport" id="promo-viewport">
+        <div class="promo-track" id="promo-track">
+          <article class="promo-slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
+            <img src="assets/dish-butter-chicken.jpg" alt="Butter chicken curry in a copper handi" width="1080" height="810" />
+            <div class="promo-scrim"></div>
+            <div class="container promo-content">
+              <p class="promo-eyebrow">Lunch · 11:30 AM – 4:00 PM</p>
+              <h2 class="promo-title">Weekday Veg Combos from ₹230</h2>
+              <p class="promo-note">Indian Veg Combo ₹230 &middot; Chinese Veg Combo ₹240. Listed prices may vary by platform.</p>
+              <a class="btn btn-gold promo-cta" href="#menu" data-select-category="combos">View Combos</a>
+            </div>
+          </article>
+
+          <article class="promo-slide" role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
+            <img src="assets/gallery-interior.jpg" alt="Warm Punjabi Nation dining room seating" width="1344" height="756" loading="lazy" />
+            <div class="promo-scrim"></div>
+            <div class="container promo-content">
+              <p class="promo-eyebrow">Dine-In Savings</p>
+              <h2 class="promo-title">Partner Dine-In Offers</h2>
+              <p class="promo-note">Swiggy Dineout &amp; EazyDiner frequently list 15–25% off total bill. Confirm active terms before visiting.</p>
+              <button class="btn btn-gold promo-cta" type="button" data-open-booking>Book Now</button>
+            </div>
+          </article>
+
+          <article class="promo-slide" role="group" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
+            <img src="assets/gallery-platter.jpg" alt="Mixed tandoori platter with seekh kebabs and tikka" width="1344" height="756" loading="lazy" />
+            <div class="promo-scrim"></div>
+            <div class="container promo-content">
+              <p class="promo-eyebrow">From the Tandoor</p>
+              <h2 class="promo-title">Tandoori Chicken &amp; Grill Platters</h2>
+              <p class="promo-note">Tandoori Chicken ₹245 / pc &middot; Mixed platters from ₹490+.</p>
+              <a class="btn btn-gold promo-cta" href="#menu" data-select-category="starters">View Starters</a>
+            </div>
+          </article>
+
+          <article class="promo-slide" role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
+            <img src="assets/gallery-biryani.jpg" alt="Chicken Tikka Biryani served in a clay handi with raita" width="1080" height="810" loading="lazy" />
+            <div class="promo-scrim"></div>
+            <div class="container promo-content">
+              <p class="promo-eyebrow">Groups &amp; Takeaway</p>
+              <h2 class="promo-title">Team Lunches &amp; Bulk Orders</h2>
+              <p class="promo-note">Office lunches, family dinners, and packed biryani or grill trays.</p>
+              <button class="btn btn-gold promo-cta" type="button" data-open-booking data-booking-mode="group">Book Group Table</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Prev / Next Arrows -->
+        <button class="promo-arrow promo-prev" type="button" id="promo-prev" aria-label="Previous offer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="promo-arrow promo-next" type="button" id="promo-next" aria-label="Next offer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+
+      <!-- Indicator Dots BELOW the banner (one dot per offer) -->
+      <div class="promo-dots-bar">
+        <div class="promo-dots" id="promo-dots" role="tablist" aria-label="Choose offer slide">
+          <button class="promo-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Offer 1 of 4" data-slide="0"><span></span></button>
+          <button class="promo-dot" type="button" role="tab" aria-selected="false" aria-label="Offer 2 of 4" data-slide="1"><span></span></button>
+          <button class="promo-dot" type="button" role="tab" aria-selected="false" aria-label="Offer 3 of 4" data-slide="2"><span></span></button>
+          <button class="promo-dot" type="button" role="tab" aria-selected="false" aria-label="Offer 4 of 4" data-slide="3"><span></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concise Intro + Dining Links -->
+    <section class="section intro-band">
+      <div class="container">
+        <div class="intro-grid">
+          <p class="eyebrow">Guindy, Since ~2010</p>
+          <div class="intro-copy">
+            <h2 class="intro-statement">
+              North Indian and Punjabi casual dining for weekday lunches, family dinners, and takeaway.
+            </h2>
+            <p class="intro-sub">
+              Located at No. 15, GST Road, close to Guindy Industrial Estate and Kathipara Flyover. Dine in, call ahead for a table, or order online.
+            </p>
+            <div class="platform-links-inline">
+              <a href="https://www.swiggy.com/search?query=Punjabi%20Nation%20Guindy" target="_blank" rel="noopener noreferrer">Swiggy</a>
+              <a href="https://www.zomato.com/chennai/restaurants?q=Punjabi+Nation+Guindy" target="_blank" rel="noopener noreferrer">Zomato</a>
+              <a href="https://www.eazydiner.com/chennai/restaurants?q=Punjabi+Nation+Guindy" target="_blank" rel="noopener noreferrer">EazyDiner</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032" target="_blank" rel="noopener noreferrer">Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Dishes (2 per row on portrait phones; asymmetric on desktop) -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Popular Dishes</p>
+            <h2 class="section-title">From the Tandoor &amp; Kitchen</h2>
+          </div>
+          <p class="section-lead">
+            Six dishes regulars order most across dine-in and delivery.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <article class="dish-card dish-spotlight">
+            <div class="dish-media">
+              <img src="assets/dish-tandoori.jpg" alt="Char-roasted Tandoori Chicken with mint chutney and red onion rings" width="1080" height="810" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <h3 class="dish-name"><span class="diet-dot diet-nonveg" title="Non-Vegetarian" aria-label="Non-Vegetarian"></span>Tandoori Chicken</h3>
+                <span class="dish-price">₹245<small> / pc</small></span>
+              </div>
+              <p class="dish-desc">Chicken marinated in curd and red spices, roasted over charcoal. Served with mint chutney and sliced onion. Platters available from ₹490+.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="assets/dish-butter-chicken.jpg" alt="Butter Chicken served in a copper handi with cream swirl" width="1080" height="810" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <h3 class="dish-name"><span class="diet-dot diet-nonveg" title="Non-Vegetarian" aria-label="Non-Vegetarian"></span>Butter Chicken</h3>
+                <span class="dish-price">₹495</span>
+              </div>
+              <p class="dish-desc">Tandoor-roasted chicken in a tomato, butter, and cashew gravy finished with kasuri methi.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="assets/dish-dal-makhani.jpg" alt="Dal Makhani in a clay bowl topped with cream and butter" width="1080" height="810" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <h3 class="dish-name"><span class="diet-dot diet-veg" title="Vegetarian" aria-label="Vegetarian"></span>Dal Makhani</h3>
+                <span class="dish-price">₹340</span>
+              </div>
+              <p class="dish-desc">Slow-cooked whole black lentils finished with butter, tomato, and cream.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="assets/dish-paneer.jpg" alt="Kadai Paneer and Paneer Butter Masala in brass bowls" width="1080" height="810" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <h3 class="dish-name"><span class="diet-dot diet-veg" title="Vegetarian" aria-label="Vegetarian"></span>Kadai &amp; Butter Paneer</h3>
+                <span class="dish-price">₹400</span>
+              </div>
+              <p class="dish-desc">Paneer cooked in spiced bell-pepper kadai masala or rich butter-tomato gravy.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="assets/dish-breads-lassi.jpg" alt="Garlic Naan, Makki Ki Roti, and brass tumblers of Sweet and Mango Lassi" width="1080" height="810" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <h3 class="dish-name"><span class="diet-dot diet-veg" title="Vegetarian" aria-label="Vegetarian"></span>Garlic Naan &amp; Lassi</h3>
+                <span class="dish-price">₹120<small> / ₹130</small></span>
+              </div>
+              <p class="dish-desc">Clay-oven garlic naan brushed with ghee paired with chilled sweet or mango lassi.</p>
+            </div>
+          </article>
+
+          <article class="dish-card">
+            <div class="dish-media">
+              <img src="assets/gallery-kulfi.jpg" alt="Matka Kulfi in terracotta pots and Gulab Jamun with Rabri" width="1080" height="810" loading="lazy" />
+            </div>
+            <div class="dish-body">
+              <div class="dish-top">
+                <h3 class="dish-name"><span class="diet-dot diet-veg" title="Vegetarian" aria-label="Vegetarian"></span>Matka Kulfi &amp; Rabri</h3>
+                <span class="dish-price">₹140<small> / ₹200</small></span>
+              </div>
+              <p class="dish-desc">Saffron-pistachio matka kulfi and warm gulab jamun served with thick rabri.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="phulkari-rule" aria-hidden="true"></div>
+
+    <!-- Full Menu Section -->
+    <section class="section section-sand" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Menu</p>
+            <h2 class="section-title">Dishes &amp; Prices</h2>
+          </div>
+          <p class="section-lead">
+            North Indian curries, tandoori starters, breads, biryanis, combos, and desserts.
+          </p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="menu-search-wrap">
+            <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="menu-search"
+              class="menu-search"
+              placeholder="Search naan, paneer, biryani, lassi…"
+              aria-label="Search menu dishes"
+              autocomplete="off"
+            />
+            <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+
+          <div class="diet-toggle" role="group" aria-label="Filter by diet">
+            <button class="diet-btn active" type="button" data-diet="all">All</button>
+            <button class="diet-btn" type="button" data-diet="veg">
+              <span class="diet-dot diet-veg" aria-hidden="true"></span>Veg
+            </button>
+            <button class="diet-btn" type="button" data-diet="nonveg">
+              <span class="diet-dot diet-nonveg" aria-label="Non-Vegetarian"></span>Non-Veg
+            </button>
+          </div>
+        </div>
+
+        <div class="category-tabs-shell">
+          <div class="category-tabs" role="tablist" aria-label="Menu categories" id="category-tabs">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-category="all">All</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="starters">Starters</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="veg-curries">Veg Curries</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="nonveg-curries">Non-Veg</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="breads">Breads</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="rice">Rice &amp; Biryani</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="combos">Combos</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-category="desserts">Drinks &amp; Sweets</button>
+          </div>
+        </div>
+
+        <div class="menu-status-row">
+          <span id="menu-count" class="menu-count-label" aria-live="polite"></span>
+          <button type="button" id="reset-filters" class="reset-filters-btn" hidden>Reset filters</button>
+        </div>
+
+        <div class="menu-groups" id="menu-groups" aria-live="polite"></div>
+
+        <div class="menu-footer-bar">
+          <p class="menu-disclaimer">
+            Prices reflect publicly listed rates in INR (taxes extra as applicable) and may vary between dine-in, takeaway, and delivery platforms.
+          </p>
+          <a class="btn btn-crimson btn-sm" href="https://www.swiggy.com/search?query=Punjabi%20Nation%20Guindy" target="_blank" rel="noopener noreferrer">Order on Swiggy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Groups & Takeaway (4 balanced tiles -> 2x2 on phones) -->
+    <section class="section section-groups" id="groups">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Dining &amp; Orders</p>
+            <h2 class="section-title">Groups, Teams &amp; Takeaway</h2>
+          </div>
+          <p class="section-lead">
+            Practical options for offices around Guindy Industrial Estate and families nearby.
+          </p>
+        </div>
+
+        <div class="groups-grid-tiles">
+          <div class="group-tile">
+            <span class="group-num">01</span>
+            <h3>Team Lunches</h3>
+            <p>Lunch service daily from 11:30 AM to 4:00 PM with veg combos and sharing curries.</p>
+          </div>
+          <div class="group-tile">
+            <span class="group-num">02</span>
+            <h3>Family Dinners</h3>
+            <p>Air-conditioned casual seating for weekday and weekend dinners until 11:30 PM.</p>
+          </div>
+          <div class="group-tile">
+            <span class="group-num">03</span>
+            <h3>Bulk Platters</h3>
+            <p>Tandoori starters, gravies, naan baskets, and biryanis packed for home or office gatherings.</p>
+          </div>
+          <div class="group-tile">
+            <span class="group-num">04</span>
+            <h3>Takeaway</h3>
+            <p>Call ahead to order directly for pickup at No. 15, GST Road near Hablis Hotel.</p>
+          </div>
+        </div>
+
+        <div class="groups-actions">
+          <button class="btn btn-crimson" type="button" data-open-booking data-booking-mode="group">Group Table Inquiry</button>
+          <a class="btn btn-outline-dark" href="https://wa.me/919840594433?text=Hello%20Punjabi%20Nation%2C%20I%E2%80%99d%20like%20to%20inquire%20about%20a%20group%20table%20or%20bulk%20order." target="_blank" rel="noopener noreferrer">WhatsApp Desk</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restaurant Story (solid deep red, clean typography, no decorative blobs or sticker stamp) -->
+    <section class="section section-crimson" id="story">
+      <div class="container story-grid">
+        <div class="story-media-wrap">
+          <div class="haveli-arch">
+            <img
+              src="assets/gallery-tandoor.jpg"
+              alt="Fresh garlic naan being lifted from a clay tandoor oven"
+              width="1080"
+              height="810"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="story-content">
+          <p class="eyebrow eyebrow-gold">Our Story</p>
+          <h2 class="section-title section-title-light">
+            Serving Guindy since around 2010.
+          </h2>
+          <p class="story-text">
+            Punjabi Nation opened along Grand Southern Trunk Road to bring North Indian and Punjabi food to South Chennai — focusing on clay-oven starters, rich gravies, fresh breads, and chilled lassi.
+          </p>
+          <p class="story-text">
+            Over the years it has become a regular lunch stop for nearby offices and a casual dinner spot for families around Guindy, Ramapuram, and Kathipara.
+          </p>
+
+          <dl class="story-facts">
+            <div>
+              <dt>Established</dt>
+              <dd>~2010</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>GST Road, Guindy</dd>
+            </div>
+            <div>
+              <dt>Service</dt>
+              <dd>Lunch &amp; Dinner Daily</dd>
+            </div>
+          </dl>
+
+          <div class="story-actions">
+            <button class="btn btn-gold" type="button" data-open-booking>Book a Table</button>
+            <a class="link-light" href="#contact">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery (4 balanced unique photos -> clean 2x2 grid on phones, 4-up row on desktop) -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Gallery</p>
+            <h2 class="section-title">Dining Room &amp; Food</h2>
+          </div>
+          <p class="section-lead">
+            Tap any photo to open it full size.
+          </p>
+        </div>
+
+        <div class="gallery-mosaic">
+          <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-interior.jpg" data-lightbox-caption="Warm dining room with deep red banquettes, cream walls, and brass tableware.">
+            <img src="assets/gallery-interior.jpg" alt="Restaurant dining room with deep red banquettes and wood tables" width="1344" height="756" loading="lazy" />
+            <span class="tile-caption">Dining Room</span>
+          </button>
+
+          <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-platter.jpg" data-lightbox-caption="Mixed tandoori platter with seekh kebabs, chicken tikka, paneer tikka, and chutneys.">
+            <img src="assets/gallery-platter.jpg" alt="Mixed Punjabi tandoori platter with seekh kebabs and tikka" width="1344" height="756" loading="lazy" />
+            <span class="tile-caption">Grill Platter</span>
+          </button>
+
+          <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-biryani.jpg" data-lightbox-caption="Chicken Tikka Biryani served in a clay handi with cucumber raita.">
+            <img src="assets/gallery-biryani.jpg" alt="Chicken Tikka Biryani in a clay handi with raita" width="1080" height="810" loading="lazy" />
+            <span class="tile-caption">Handi Biryani</span>
+          </button>
+
+          <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-dining-table.jpg" data-lightbox-caption="Warm butter naan with curry handi and brass tumbler of lassi.">
+            <img src="assets/gallery-dining-table.jpg" alt="Hands tearing butter naan over a copper handi of curry" width="1080" height="810" loading="lazy" />
+            <span class="tile-caption">Evening Table</span>
+          </button>
+        </div>
+
+        <p class="gallery-note">
+          Representative photography shown; can be swapped directly with official restaurant shoot photos in <code>assets/</code>.
+        </p>
+      </div>
+    </section>
+
+    <div class="phulkari-rule" aria-hidden="true"></div>
+
+    <!-- Ratings (Honest platform links — zero fabricated review quotes!) -->
+    <section class="section section-sand" id="ratings">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Public Listings</p>
+            <h2 class="section-title">Ratings Across Platforms</h2>
+          </div>
+          <p class="section-lead">
+            Publicly listed scores typically range from 4.0 to 4.3 out of 5 across major Indian dining platforms. Read verified guest reviews directly below.
+          </p>
+        </div>
+
+        <div class="platform-score-grid">
+          <a class="score-tile" href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032" target="_blank" rel="noopener noreferrer">
+            <span class="score-platform">Google Maps</span>
+            <span class="score-val">~4.0 / 5</span>
+            <span class="score-link">Read reviews</span>
+          </a>
+          <a class="score-tile" href="https://www.swiggy.com/search?query=Punjabi%20Nation%20Guindy" target="_blank" rel="noopener noreferrer">
+            <span class="score-platform">Swiggy</span>
+            <span class="score-val">~4.0 / 5</span>
+            <span class="score-link">View listing</span>
+          </a>
+          <a class="score-tile" href="https://www.eazydiner.com/chennai/restaurants?q=Punjabi+Nation+Guindy" target="_blank" rel="noopener noreferrer">
+            <span class="score-platform">EazyDiner</span>
+            <span class="score-val">~4.0 / 5</span>
+            <span class="score-link">View listing</span>
+          </a>
+          <a class="score-tile" href="https://www.justdial.com/Chennai/Punjabi-Nation-Guindy/" target="_blank" rel="noopener noreferrer">
+            <span class="score-platform">Justdial</span>
+            <span class="score-val">4.0–4.3 / 5</span>
+            <span class="score-link">Read reviews</span>
+          </a>
+        </div>
+
+        <p class="ratings-note">
+          Most frequently mentioned dishes include Tandoori Chicken, Butter Chicken, Garlic Naan, and Sweet Punjabi Lassi. On Friday–Sunday evenings, calling ahead helps confirm seating wait times.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact & Visit -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 class="section-title">Visit Us in Guindy</h2>
+          </div>
+          <p class="section-lead">
+            No. 15, GST Road near Hablis Hotel and Kathipara Flyover.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details">
+            <div class="contact-block">
+              <h3 class="contact-label">Address</h3>
+              <p class="contact-value">
+                No. 15, Grand Southern Trunk (GST) Road<br />
+                Guindy Industrial Estate, near Hablis Hotel<br />
+                Guindy, Chennai, Tamil Nadu 600032
+              </p>
+              <p class="contact-hint">Nearest transit: Guindy Metro Station (Blue Line) &amp; Guindy Railway Station</p>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="contact-label">Opening Hours</h3>
+              <div class="hours-list">
+                <div class="hours-row">
+                  <span>Lunch (Daily)</span>
+                  <strong>11:30 AM – 4:00 PM</strong>
+                </div>
+                <div class="hours-row">
+                  <span>Dinner (Daily)</span>
+                  <strong>6:00 PM – 11:30 PM</strong>
+                </div>
+              </div>
+              <p class="contact-hint">
+                <span class="inline-live-status" data-live-status>
+                  <span class="status-dot"></span>
+                  <span class="status-text">Checking current Chennai time…</span>
+                </span>
+              </p>
+            </div>
+
+            <div class="contact-block">
+              <h3 class="contact-label">Phone</h3>
+              <div class="phone-links">
+                <a class="phone-link" href="tel:+914442609171">+91 44 4260 9171</a>
+                <a class="phone-link" href="tel:+919840594433">+91 98405 94433</a>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <button class="btn btn-crimson" type="button" data-open-booking>Book a Table</button>
+              <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032" target="_blank" rel="noopener noreferrer">Get Directions</a>
+              <a class="btn btn-outline-dark" href="tel:+919840594433">Call Now</a>
+            </div>
+          </div>
+
+          <div class="contact-map-wrap">
+            <div class="map-frame" id="map-frame">
+              <iframe
+                title="Map showing Punjabi Nation on GST Road, Guindy, Chennai"
+                src="https://maps.google.com/maps?q=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+              <button type="button" class="map-unlock-btn" id="map-unlock-btn" aria-label="Enable interactive map panning">
+                <span>Tap to use map</span>
+              </button>
+              <button type="button" class="map-relock-btn" id="map-relock-btn" aria-label="Lock map for easier scrolling" hidden>
+                Lock map
+              </button>
+            </div>
+            <div class="map-caption">
+              <span>Near Hablis Hotel &middot; Kathipara Flyover</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="#top">
+            <svg class="brand-mark" viewBox="0 0 44 44" width="38" height="38" aria-hidden="true">
+              <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.4" />
+              <path d="M22 9 L35 22 L22 35 L9 22 Z" fill="none" stroke="currentColor" stroke-width="1.2" />
+              <path d="M22 14 L26 22 L22 30 L18 22 Z" fill="currentColor" />
+              <circle cx="22" cy="22" r="2" fill="#420B0E" />
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">Punjabi Nation</span>
+              <span class="brand-sub">Guindy, Chennai</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            North Indian and Punjabi dining on GST Road, open daily for lunch and dinner.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul>
+            <li><a href="#featured">Popular Dishes</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#groups">Groups &amp; Takeaway</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#ratings">Ratings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Address</h4>
+          <p>
+            No. 15, GST Road, Guindy Industrial Estate<br />
+            Near Hablis Hotel, Chennai – 600032
+          </p>
+          <p>
+            Daily: 11:30 AM – 4:00 PM<br />
+            6:00 PM – 11:30 PM
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+914442609171">+91 44 4260 9171</a></li>
+            <li><a href="tel:+919840594433">+91 98405 94433</a></li>
+            <li><button class="footer-link-btn" type="button" data-open-booking>Book a Table</button></li>
+            <li><a href="https://wa.me/919840594433?text=Hello%20Punjabi%20Nation%2C%20I%E2%80%99d%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer">WhatsApp Desk</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032" target="_blank" rel="noopener noreferrer">Get Directions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Punjabi Nation, Guindy, Chennai.</p>
+        <p>Sample website concept built from publicly listed business details.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Action Bar -->
+  <div class="mobile-action-bar" id="mobile-action-bar" aria-label="Quick actions">
+    <a href="#menu" class="mob-act">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      <span>Menu</span>
+    </a>
+    <a href="tel:+919840594433" class="mob-act">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Punjabi+Nation+15+GST+Road+Guindy+Chennai+600032" target="_blank" rel="noopener noreferrer" class="mob-act">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Directions</span>
+    </a>
+    <button type="button" class="mob-act mob-act-primary" data-open-booking>
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <span>Book</span>
+    </button>
+  </div>
+
+  <!-- Book a Table Modal -->
+  <div class="modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title" hidden>
+    <div class="modal-backdrop" data-close-booking></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Guindy, GST Road</p>
+          <h2 id="booking-title">Book a Table</h2>
+        </div>
+        <button class="icon-close dark" type="button" data-close-booking aria-label="Close booking dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <form id="booking-form" class="booking-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="booking-name">Name</label>
+            <input type="text" id="booking-name" name="name" placeholder="Your name" required autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <label for="booking-phone">Phone</label>
+            <input type="tel" id="booking-phone" name="phone" placeholder="+91 98XXX XXXXX" required autocomplete="tel" />
+          </div>
+        </div>
+
+        <div class="form-row form-row-3">
+          <div class="form-field">
+            <label for="booking-date">Date</label>
+            <input type="date" id="booking-date" name="date" required />
+          </div>
+          <div class="form-field">
+            <label for="booking-guests">Guests</label>
+            <select id="booking-guests" name="guests">
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4" selected>4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8+">8+ Group</option>
+              <option value="15+ Corporate">15+ Team</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="booking-slot">Time</label>
+            <select id="booking-slot" name="slot">
+              <option value="Lunch (12:30 PM)">Lunch · 12:30 PM</option>
+              <option value="Lunch (1:30 PM)">Lunch · 1:30 PM</option>
+              <option value="Lunch (2:30 PM)">Lunch · 2:30 PM</option>
+              <option value="Dinner (7:00 PM)">Dinner · 7:00 PM</option>
+              <option value="Dinner (8:00 PM)" selected>Dinner · 8:00 PM</option>
+              <option value="Dinner (9:30 PM)">Dinner · 9:30 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="booking-note">Note (optional)</label>
+          <textarea id="booking-note" name="note" rows="2" placeholder="High chair, group seating, or dish preferences"></textarea>
+        </div>
+
+        <p class="form-error" id="booking-error" role="alert" hidden></p>
+
+        <button class="btn btn-crimson btn-block" type="submit">Prepare Request</button>
+        <p class="booking-footnote">
+          Or call directly: <a href="tel:+919840594433">+91 98405 94433</a> &middot; <a href="tel:+914442609171">+91 44 4260 9171</a>
+        </p>
+      </form>
+
+      <div id="booking-confirmation" class="booking-confirmation" hidden>
+        <h3>Send Your Request</h3>
+        <p class="confirm-lead">
+          Send these details on WhatsApp or call the restaurant desk to confirm seating:
+        </p>
+        <div class="confirm-summary" id="confirm-summary"></div>
+        <div class="confirm-actions">
+          <a class="btn btn-whatsapp btn-block" id="whatsapp-booking-link" href="https://wa.me/919840594433" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
+          <a class="btn btn-crimson btn-block" href="tel:+919840594433">Call +91 98405 94433</a>
+          <button class="btn btn-outline-dark btn-block" type="button" id="copy-booking-btn">Copy Details</button>
+        </div>
+        <button class="text-link-btn" type="button" id="edit-booking-btn">Edit details</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal lightbox" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Photo gallery viewer" hidden>
+    <div class="modal-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" type="button" data-close-lightbox aria-label="Close image viewer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <button class="lightbox-nav prev" type="button" id="lightbox-prev" aria-label="Previous image">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+        <span class="lightbox-counter" id="lightbox-counter"></span>
+      </figure>
+      <button class="lightbox-nav next" type="button" id="lightbox-next" aria-label="Next image">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
