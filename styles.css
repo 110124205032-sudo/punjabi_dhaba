@@ -782,36 +782,94 @@ button, input, select, textarea {
   border-radius: 25px;
   overflow: hidden;
   background: var(--crimson-dark);
+  isolation: isolate;
 }
 
+/* Stacked slide stage — avoids giant off-screen translate3d strips & GPU layer eviction */
 .promo-track {
-  display: flex;
+  position: relative;
   width: 100%;
-  transform: translate3d(0, 0, 0);
-  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
+  height: 360px;
 }
 
-.promo-track.no-transition {
-  transition: none !important;
+@media (min-width: 768px) {
+  .promo-track {
+    height: 410px;
+  }
 }
 
 .promo-slide {
-  position: relative;
-  flex: 0 0 100%;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  min-height: 360px;
+  height: 100%;
   display: flex;
   align-items: flex-end;
   color: var(--cream);
   overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 0;
+  transform: none;
 }
 
 @media (min-width: 768px) {
   .promo-slide {
-    min-height: 410px;
     align-items: center;
   }
+}
+
+.promo-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 2;
+  transform: none;
+}
+
+.promo-slide.is-entering,
+.promo-slide.is-exiting {
+  opacity: 1;
+  visibility: visible;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.promo-slide.is-entering {
+  z-index: 3;
+}
+
+.promo-slide.is-exiting {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.promo-slide.prep-from-right {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(100%);
+  transition: none;
+  z-index: 3;
+}
+
+.promo-slide.prep-from-left {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-100%);
+  transition: none;
+  z-index: 3;
+}
+
+.promo-slide.exit-to-left {
+  transform: translateX(-100%);
+}
+
+.promo-slide.exit-to-right {
+  transform: translateX(100%);
+}
+
+.promo-slide.enter-center {
+  transform: translateX(0);
 }
 
 .promo-slide img {
@@ -821,6 +879,7 @@ button, input, select, textarea {
   height: 100%;
   object-fit: cover;
   object-position: center 45%;
+  display: block;
 }
 
 .promo-scrim {

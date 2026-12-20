@@ -196,101 +196,130 @@ function initHeroVideo() {
   }
 }
 
-/* Full-width promotional offers carousel: seamless leftward slide, dots below, no visible pause button */
+/* Full-width promotional offers carousel: stacked leftward slide (zero GPU eviction / blank tab bug) */
 function initPromoCarousel() {
   const carousel = document.getElementById('offers');
   const track = document.getElementById('promo-track');
-  const realSlides = Array.from(track?.querySelectorAll('.promo-slide') || []);
+  const slides = Array.from(track?.querySelectorAll('.promo-slide') || []);
   const dots = Array.from(carousel?.querySelectorAll('.promo-dot') || []);
   const prevBtn = document.getElementById('promo-prev');
   const nextBtn = document.getElementById('promo-next');
-  if (!carousel || !track || realSlides.length < 2) return;
+  if (!carousel || !track || slides.length < 2) return;
 
-  const count = realSlides.length;
+  const count = slides.length;
   const reducedMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const TRANSITION_MS = 640;
 
-  // Clone first slide at the end so slide 4 -> slide 1 transitions smoothly leftward
-  const cloneFirst = realSlides[0].cloneNode(true);
-  cloneFirst.setAttribute('aria-hidden', 'true');
-  cloneFirst.querySelectorAll('a, button').forEach(el => el.setAttribute('tabindex', '-1'));
-  track.appendChild(cloneFirst);
-
-  let trackIndex = 0; // 0..count (count === clone of slide 0)
+  let current = 0;
   let hoverPaused = false;
   let focusPaused = false;
-  let isTransitioning = false;
+  let windowBlurred = false;
+  let animating = false;
+  let animTimeout = null;
   let timer = null;
   let touchStartX = 0;
   let touchStartY = 0;
 
-  const setTrackPos = (idx, animate = true) => {
-    track.classList.toggle('no-transition', !animate);
-    track.style.transform = `translate3d(-${idx * 100}%, 0, 0)`;
-    if (!animate) void track.offsetWidth; // force reflow before re-enabling transition
+  const STATE_CLASSES = [
+    'is-active',
+    'is-entering',
+    'is-exiting',
+    'prep-from-right',
+    'prep-from-left',
+    'exit-to-left',
+    'exit-to-right',
+    'enter-center'
+  ];
+
+  const clearAnimTimeout = () => {
+    if (animTimeout) {
+      clearTimeout(animTimeout);
+      animTimeout = null;
+    }
   };
 
-  const syncAriaAndDots = realIdx => {
-    realSlides.forEach((slide, i) => {
-      const active = i === realIdx;
-      slide.setAttribute('aria-hidden', String(!active));
+  const syncDotsAndA11y = activeIdx => {
+    slides.forEach((slide, i) => {
+      const isCurrent = i === activeIdx;
+      slide.setAttribute('aria-hidden', String(!isCurrent));
       slide.querySelectorAll('a, button').forEach(el => {
-        if (active) el.removeAttribute('tabindex');
+        if (isCurrent) el.removeAttribute('tabindex');
         else el.setAttribute('tabindex', '-1');
       });
     });
     dots.forEach((dot, i) => {
-      const active = i === realIdx;
-      dot.classList.toggle('is-active', active);
-      dot.setAttribute('aria-selected', String(active));
+      const isCurrent = i === activeIdx;
+      dot.classList.toggle('is-active', isCurrent);
+      dot.setAttribute('aria-selected', String(isCurrent));
     });
   };
 
-  const goToReal = realIdx => {
-    if (isTransitioning) return;
-    const normalized = (realIdx + count) % count;
-    trackIndex = normalized;
-    isTransitioning = !reducedMQ.matches;
-    setTrackPos(trackIndex, !reducedMQ.matches);
-    syncAriaAndDots(normalized);
+  // Hard-settle every slide to exact rest state (active at transform: none, others hidden)
+  const settle = activeIdx => {
+    clearAnimTimeout();
+    current = ((activeIdx % count) + count) % count;
+    animating = false;
+    slides.forEach((slide, i) => {
+      slide.classList.remove(...STATE_CLASSES);
+      if (i === current) {
+        slide.classList.add('is-active');
+      }
+    });
+    syncDotsAndA11y(current);
   };
 
-  const next = () => {
-    if (isTransitioning) return;
-    trackIndex += 1;
-    const normalized = trackIndex % count;
-    isTransitioning = !reducedMQ.matches;
-    setTrackPos(trackIndex, !reducedMQ.matches);
-    syncAriaAndDots(normalized);
-    if (reducedMQ.matches && trackIndex === count) {
-      trackIndex = 0;
-      setTrackPos(0, false);
+  // Guarantee active slide image stays painted & decoded when returning to tab
+  const ensureVisiblePaint = () => {
+    const activeSlide = slides[current];
+    const img = activeSlide?.querySelector('img');
+    if (img && img.getAttribute('src')) {
+      if (!img.complete || img.naturalWidth === 0) {
+        const src = img.getAttribute('src');
+        img.src = '';
+        img.src = src;
+      }
     }
   };
 
-  const prev = () => {
-    if (isTransitioning) return;
-    if (trackIndex === 0) {
-      // Snap invisibly to clone at end, then glide right into last slide
-      setTrackPos(count, false);
-      trackIndex = count - 1;
-    } else {
-      trackIndex -= 1;
+  const go = (targetIdx, direction = 'left') => {
+    const nextIdx = ((targetIdx % count) + count) % count;
+    if (nextIdx === current && !animating) return;
+
+    // If an animation was still running or tab is hidden or reduced motion is on, settle immediately
+    if (animating || document.hidden || windowBlurred || reducedMQ.matches) {
+      settle(nextIdx);
+      ensureVisiblePaint();
+      return;
     }
-    isTransitioning = !reducedMQ.matches;
-    setTrackPos(trackIndex, !reducedMQ.matches);
-    syncAriaAndDots(trackIndex);
+
+    const outgoing = slides[current];
+    const incoming = slides[nextIdx];
+    const fromClass = direction === 'left' ? 'prep-from-right' : 'prep-from-left';
+    const exitClass = direction === 'left' ? 'exit-to-left' : 'exit-to-right';
+
+    animating = true;
+    current = nextIdx;
+    syncDotsAndA11y(current);
+
+    incoming.classList.remove(...STATE_CLASSES);
+    incoming.classList.add(fromClass);
+    void incoming.offsetWidth; // commit starting offset
+
+    outgoing.classList.remove('is-active');
+    outgoing.classList.add('is-exiting', exitClass);
+    incoming.classList.remove(fromClass);
+    incoming.classList.add('is-entering', 'enter-center');
+
+    clearAnimTimeout();
+    animTimeout = setTimeout(() => {
+      settle(current);
+      ensureVisiblePaint();
+    }, TRANSITION_MS);
   };
 
-  track.addEventListener('transitionend', e => {
-    if (e.target !== track || e.propertyName !== 'transform') return;
-    if (trackIndex === count) {
-      trackIndex = 0;
-      setTrackPos(0, false);
-    }
-    isTransitioning = false;
-  });
+  const next = () => go(current + 1, 'left');
+  const prev = () => go(current - 1, 'right');
 
-  // Fallback guard in case transitionend doesn't fire (background tab)
   const stopTimer = () => {
     if (timer) {
       clearInterval(timer);
@@ -300,18 +329,52 @@ function initPromoCarousel() {
 
   const startTimer = () => {
     stopTimer();
-    if (hoverPaused || focusPaused || reducedMQ.matches) return;
-    timer = setInterval(() => {
-      isTransitioning = false;
-      next();
-    }, 5000);
+    if (document.hidden || windowBlurred || hoverPaused || focusPaused || reducedMQ.matches) return;
+    timer = setInterval(next, 5000);
   };
+
+  const recoverOnReturn = () => {
+    settle(current);
+    ensureVisiblePaint();
+    startTimer();
+  };
+
+  // Pause & recover cleanly across tab switches, Alt+Tab, and bfcache returns
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      stopTimer();
+      settle(current);
+    } else {
+      windowBlurred = false;
+      recoverOnReturn();
+    }
+  });
+
+  window.addEventListener('blur', () => {
+    windowBlurred = true;
+    stopTimer();
+    settle(current);
+  });
+
+  window.addEventListener('focus', () => {
+    windowBlurred = false;
+    recoverOnReturn();
+  });
+
+  window.addEventListener('pageshow', () => {
+    windowBlurred = false;
+    recoverOnReturn();
+  });
 
   prevBtn?.addEventListener('click', () => { prev(); startTimer(); });
   nextBtn?.addEventListener('click', () => { next(); startTimer(); });
 
   dots.forEach((dot, idx) => {
-    dot.addEventListener('click', () => { goToReal(idx); startTimer(); });
+    dot.addEventListener('click', () => {
+      const dir = idx < current ? 'right' : 'left';
+      go(idx, dir);
+      startTimer();
+    });
   });
 
   // Keyboard navigation
@@ -326,11 +389,11 @@ function initPromoCarousel() {
       startTimer();
     } else if (e.key === 'Home') {
       e.preventDefault();
-      goToReal(0);
+      go(0, 'right');
       startTimer();
     } else if (e.key === 'End') {
       e.preventDefault();
-      goToReal(count - 1);
+      go(count - 1, 'left');
       startTimer();
     }
   });
@@ -360,7 +423,7 @@ function initPromoCarousel() {
     }
   }, { passive: true });
 
-  // Category jump links inside promo slides (including cloned slide!)
+  // Category jump links inside promo slides
   carousel.querySelectorAll('[data-select-category]').forEach(link => {
     link.addEventListener('click', () => {
       const cat = link.dataset.selectCategory;
@@ -369,8 +432,7 @@ function initPromoCarousel() {
     });
   });
 
-  syncAriaAndDots(0);
-  setTrackPos(0, false);
+  settle(0);
   startTimer();
 }
 

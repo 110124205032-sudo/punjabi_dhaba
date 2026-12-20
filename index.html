@@ -1,40 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Punjabi Nation — North Indian & Punjabi restaurant on GST Road, Guindy, Chennai (near Hablis Hotel). Tandoori chicken, butter chicken, dal makhani, garlic naan, biryani, and lassi. Open daily 11:30 AM – 4 PM & 6 PM – 11:30 PM." />
+  <meta name="description" content="Punjabi Nation on GST Road, Guindy, Chennai (near Hablis Hotel). North Indian &amp; Punjabi curries, tandoor, biryani, and lassi. Open daily for lunch and dinner." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#5F1317" />
+  <meta name="geo.region" content="IN-TN" />
+  <meta name="geo.placename" content="Guindy, Chennai" />
+
+  <!-- Replace YOUR-DOMAIN.example with the restaurant's live HTTPS domain before launch -->
+  <link rel="canonical" href="https://YOUR-DOMAIN.example/" />
+
+  <!-- Google Search Console: uncomment and paste your real verification code after adding the property -->
+  <!-- <meta name="google-site-verification" content="PASTE_YOUR_GSC_CODE_HERE" /> -->
 
   <!-- Brand Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235F1317'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23D69A32' stroke-width='2.4'/%3E%3Cpath d='M32 14 L50 32 L32 50 L14 32 Z' fill='none' stroke='%23D69A32' stroke-width='2'/%3E%3Cpath d='M32 20 L39 32 L32 44 L25 32 Z' fill='%23D69A32'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%235F1317'/%3E%3C/svg%3E" />
 
-  <!-- Social Preview -->
+  <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="restaurant.restaurant" />
-  <meta property="og:title" content="Punjabi Nation — Guindy, Chennai" />
-  <meta property="og:description" content="North Indian &amp; Punjabi restaurant at No. 15, GST Road, Guindy (near Hablis Hotel). Open daily 11:30 AM – 4 PM &amp; 6 PM – 11:30 PM." />
-  <meta property="og:image" content="assets/hero-feast.jpg" />
+  <meta property="og:site_name" content="Punjabi Nation" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://YOUR-DOMAIN.example/" />
+  <meta property="og:title" content="Punjabi Nation | Punjabi &amp; North Indian Restaurant in Guindy, Chennai" />
+  <meta property="og:description" content="Punjabi and North Indian dining at No. 15, GST Road, Guindy (near Hablis Hotel). Open daily 11:30 AM – 4 PM &amp; 6 PM – 11:30 PM." />
+  <meta property="og:image" content="https://YOUR-DOMAIN.example/assets/hero-feast.jpg" />
+  <meta property="og:image:alt" content="Punjabi Nation dishes: butter chicken, tandoori chicken, garlic naan, dal makhani, and lassi" />
+
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Punjabi Nation — Guindy, Chennai" />
-  <meta name="twitter:description" content="Tandoor, North Indian curries, naan, biryani, and lassi on GST Road, Guindy." />
+  <meta name="twitter:title" content="Punjabi Nation | Guindy, Chennai" />
+  <meta name="twitter:description" content="Tandoor, North Indian curries, naan, biryani, and lassi on GST Road, Guindy, Chennai." />
+  <meta name="twitter:image" content="https://YOUR-DOMAIN.example/assets/hero-feast.jpg" />
+  <meta name="twitter:image:alt" content="Punjabi Nation spread in Guindy, Chennai" />
 
-  <title>Punjabi Nation — Guindy, Chennai</title>
+  <title>Punjabi Nation | Punjabi &amp; North Indian Restaurant in Guindy, Chennai</title>
 
+  <link rel="preload" as="image" href="assets/hero-feast.jpg" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 
+  <!-- Verified Restaurant & Menu Structured Data (no unverified reviews or fake ratings) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     "name": "Punjabi Nation",
+    "description": "Casual North Indian and Punjabi restaurant located on GST Road in Guindy, Chennai near Hablis Hotel, serving tandoori starters, curries, breads, biryanis, combos, and lassi.",
+    "url": "https://YOUR-DOMAIN.example/",
+    "image": "https://YOUR-DOMAIN.example/assets/hero-feast.jpg",
     "servesCuisine": ["Punjabi", "North Indian", "Mughlai", "Chinese"],
     "priceRange": "₹₹",
+    "acceptsReservations": true,
     "telephone": "+91-44-42609171",
-    "image": "assets/hero-feast.jpg",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+91-44-42609171",
+        "contactType": "reservations",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Tamil", "Hindi"]
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+91-9840594433",
+        "contactType": "reservations",
+        "areaServed": "IN",
+        "availableLanguage": ["English", "Tamil", "Hindi"]
+      }
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "No. 15, Grand Southern Trunk Road, Guindy Industrial Estate, near Hablis Hotel",
@@ -43,6 +80,7 @@
       "postalCode": "600032",
       "addressCountry": "IN"
     },
+    "areaServed": ["Guindy", "Ramapuram", "Saidapet", "Chennai"],
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -56,7 +94,55 @@
         "opens": "18:00",
         "closes": "23:30"
       }
-    ]
+    ],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Punjabi Nation Menu",
+      "url": "https://YOUR-DOMAIN.example/#menu",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Starters & Tandoor",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Tandoori Chicken (per piece)", "offers": { "@type": "Offer", "price": "245", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Tandoori Momos", "offers": { "@type": "Offer", "price": "280", "priceCurrency": "INR" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Curries & Dal",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Butter Chicken", "offers": { "@type": "Offer", "price": "495", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Dal Makhani", "offers": { "@type": "Offer", "price": "340", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Paneer Butter Masala", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Kadai Paneer", "offers": { "@type": "Offer", "price": "400", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Punjabi Nation Special Mutton", "offers": { "@type": "Offer", "price": "550", "priceCurrency": "INR" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Tandoori Breads & Rice",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Garlic Naan", "offers": { "@type": "Offer", "price": "120", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Butter Naan", "offers": { "@type": "Offer", "price": "60", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Chicken Tikka Biryani", "offers": { "@type": "Offer", "price": "340", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Mutton Biryani", "offers": { "@type": "Offer", "price": "365", "priceCurrency": "INR" } }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Combos, Lassi & Desserts",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Indian Veg Combo", "offers": { "@type": "Offer", "price": "230", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Chinese Veg Combo", "offers": { "@type": "Offer", "price": "240", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Sweet Punjabi Lassi", "offers": { "@type": "Offer", "price": "130", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Mango Lassi", "offers": { "@type": "Offer", "price": "140", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Matka Kulfi", "offers": { "@type": "Offer", "price": "140", "priceCurrency": "INR" } },
+            { "@type": "MenuItem", "name": "Gulab Jamun with Rabri", "offers": { "@type": "Offer", "price": "200", "priceCurrency": "INR" } }
+          ]
+        }
+      ]
+    }
   }
   </script>
 </head>
@@ -177,7 +263,7 @@
 
             <h1 class="hero-title">
               Warmth of Punjab,<br />
-              <em>fired fresh</em> in Chennai.
+              <em>fired fresh</em> in Guindy.
             </h1>
             <p class="hero-subtitle">
               Tandoori chicken, butter chicken, dal makhani, garlic naan, and Punjabi lassi — served on GST Road near Hablis Hotel since around 2010.
@@ -243,7 +329,7 @@
           </article>
 
           <article class="promo-slide" role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
-            <img src="assets/gallery-interior.jpg" alt="Warm Punjabi Nation dining room seating" width="1344" height="756" loading="lazy" />
+            <img src="assets/gallery-interior.jpg" alt="Punjabi Nation dining room seating with deep red banquettes and brass accents" width="1344" height="756" />
             <div class="promo-scrim"></div>
             <div class="container promo-content">
               <p class="promo-eyebrow">Dine-In Savings</p>
@@ -254,7 +340,7 @@
           </article>
 
           <article class="promo-slide" role="group" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
-            <img src="assets/gallery-platter.jpg" alt="Mixed tandoori platter with seekh kebabs and tikka" width="1344" height="756" loading="lazy" />
+            <img src="assets/gallery-platter.jpg" alt="Mixed tandoori platter with seekh kebabs and tikka" width="1344" height="756" />
             <div class="promo-scrim"></div>
             <div class="container promo-content">
               <p class="promo-eyebrow">From the Tandoor</p>
@@ -265,7 +351,7 @@
           </article>
 
           <article class="promo-slide" role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
-            <img src="assets/gallery-biryani.jpg" alt="Chicken Tikka Biryani served in a clay handi with raita" width="1080" height="810" loading="lazy" />
+            <img src="assets/gallery-biryani.jpg" alt="Chicken Tikka Biryani served in a clay handi with raita" width="1080" height="810" />
             <div class="promo-scrim"></div>
             <div class="container promo-content">
               <p class="promo-eyebrow">Groups &amp; Takeaway</p>
@@ -335,7 +421,7 @@
         <div class="featured-grid">
           <article class="dish-card dish-spotlight">
             <div class="dish-media">
-              <img src="assets/dish-tandoori.jpg" alt="Char-roasted Tandoori Chicken with mint chutney and red onion rings" width="1080" height="810" loading="lazy" />
+              <img src="assets/dish-tandoori.jpg" alt="Char-roasted Tandoori Chicken with mint chutney and red onion rings" width="1080" height="810" loading="lazy" decoding="async" />
             </div>
             <div class="dish-body">
               <div class="dish-top">
@@ -348,7 +434,7 @@
 
           <article class="dish-card">
             <div class="dish-media">
-              <img src="assets/dish-butter-chicken.jpg" alt="Butter Chicken served in a copper handi with cream swirl" width="1080" height="810" loading="lazy" />
+              <img src="assets/dish-butter-chicken.jpg" alt="Butter Chicken served in a copper handi with cream swirl" width="1080" height="810" loading="lazy" decoding="async" />
             </div>
             <div class="dish-body">
               <div class="dish-top">
@@ -361,7 +447,7 @@
 
           <article class="dish-card">
             <div class="dish-media">
-              <img src="assets/dish-dal-makhani.jpg" alt="Dal Makhani in a clay bowl topped with cream and butter" width="1080" height="810" loading="lazy" />
+              <img src="assets/dish-dal-makhani.jpg" alt="Dal Makhani in a clay bowl topped with cream and butter" width="1080" height="810" loading="lazy" decoding="async" />
             </div>
             <div class="dish-body">
               <div class="dish-top">
@@ -374,7 +460,7 @@
 
           <article class="dish-card">
             <div class="dish-media">
-              <img src="assets/dish-paneer.jpg" alt="Kadai Paneer and Paneer Butter Masala in brass bowls" width="1080" height="810" loading="lazy" />
+              <img src="assets/dish-paneer.jpg" alt="Kadai Paneer and Paneer Butter Masala in brass bowls" width="1080" height="810" loading="lazy" decoding="async" />
             </div>
             <div class="dish-body">
               <div class="dish-top">
@@ -387,7 +473,7 @@
 
           <article class="dish-card">
             <div class="dish-media">
-              <img src="assets/dish-breads-lassi.jpg" alt="Garlic Naan, Makki Ki Roti, and brass tumblers of Sweet and Mango Lassi" width="1080" height="810" loading="lazy" />
+              <img src="assets/dish-breads-lassi.jpg" alt="Garlic Naan, Makki Ki Roti, and brass tumblers of Sweet and Mango Lassi" width="1080" height="810" loading="lazy" decoding="async" />
             </div>
             <div class="dish-body">
               <div class="dish-top">
@@ -400,7 +486,7 @@
 
           <article class="dish-card">
             <div class="dish-media">
-              <img src="assets/gallery-kulfi.jpg" alt="Matka Kulfi in terracotta pots and Gulab Jamun with Rabri" width="1080" height="810" loading="lazy" />
+              <img src="assets/gallery-kulfi.jpg" alt="Matka Kulfi in terracotta pots and Gulab Jamun with Rabri" width="1080" height="810" loading="lazy" decoding="async" />
             </div>
             <div class="dish-body">
               <div class="dish-top">
@@ -478,6 +564,11 @@
         </div>
 
         <div class="menu-groups" id="menu-groups" aria-live="polite"></div>
+        <noscript>
+          <p class="menu-disclaimer">
+            Menu highlights include Tandoori Chicken (₹245/pc), Butter Chicken (₹495), Dal Makhani (₹340), Paneer Butter Masala (₹400), Kadai Paneer (₹400), Garlic Naan (₹120), Butter Naan (₹60), Chicken Tikka Biryani (₹340), Mutton Biryani (₹365), Indian Veg Combo (₹230), Chinese Veg Combo (₹240), Sweet Punjabi Lassi (₹130), Matka Kulfi (₹140), and Gulab Jamun with Rabri (₹200). Call +91 44 4260 9171 for the full menu.
+          </p>
+        </noscript>
 
         <div class="menu-footer-bar">
           <p class="menu-disclaimer">
@@ -542,6 +633,7 @@
               width="1080"
               height="810"
               loading="lazy"
+              decoding="async"
             />
           </div>
         </div>
@@ -596,22 +688,22 @@
 
         <div class="gallery-mosaic">
           <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-interior.jpg" data-lightbox-caption="Warm dining room with deep red banquettes, cream walls, and brass tableware.">
-            <img src="assets/gallery-interior.jpg" alt="Restaurant dining room with deep red banquettes and wood tables" width="1344" height="756" loading="lazy" />
+            <img src="assets/gallery-interior.jpg" alt="Restaurant dining room with deep red banquettes and wood tables" width="1344" height="756" loading="lazy" decoding="async" />
             <span class="tile-caption">Dining Room</span>
           </button>
 
           <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-platter.jpg" data-lightbox-caption="Mixed tandoori platter with seekh kebabs, chicken tikka, paneer tikka, and chutneys.">
-            <img src="assets/gallery-platter.jpg" alt="Mixed Punjabi tandoori platter with seekh kebabs and tikka" width="1344" height="756" loading="lazy" />
+            <img src="assets/gallery-platter.jpg" alt="Mixed Punjabi tandoori platter with seekh kebabs and tikka" width="1344" height="756" loading="lazy" decoding="async" />
             <span class="tile-caption">Grill Platter</span>
           </button>
 
           <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-biryani.jpg" data-lightbox-caption="Chicken Tikka Biryani served in a clay handi with cucumber raita.">
-            <img src="assets/gallery-biryani.jpg" alt="Chicken Tikka Biryani in a clay handi with raita" width="1080" height="810" loading="lazy" />
+            <img src="assets/gallery-biryani.jpg" alt="Chicken Tikka Biryani in a clay handi with raita" width="1080" height="810" loading="lazy" decoding="async" />
             <span class="tile-caption">Handi Biryani</span>
           </button>
 
           <button class="gallery-tile" type="button" data-lightbox-src="assets/gallery-dining-table.jpg" data-lightbox-caption="Warm butter naan with curry handi and brass tumbler of lassi.">
-            <img src="assets/gallery-dining-table.jpg" alt="Hands tearing butter naan over a copper handi of curry" width="1080" height="810" loading="lazy" />
+            <img src="assets/gallery-dining-table.jpg" alt="Hands tearing butter naan over a copper handi of curry" width="1080" height="810" loading="lazy" decoding="async" />
             <span class="tile-caption">Evening Table</span>
           </button>
         </div>
