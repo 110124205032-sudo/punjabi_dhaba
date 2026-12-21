@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PUNJABI NATION — CLIENT INTERACTIONS
+   punjabi  dhaba— CLIENT INTERACTIONS
    Landscape-only video · Offers carousel · Live IST hours · Searchable menu
    WhatsApp & phone booking · Focus-trapped modal & lightbox
    ========================================================================== */
@@ -27,7 +27,7 @@ const MENU_CATEGORIES = [
       { name: 'Kadai Paneer', price: '₹400', diet: 'veg', desc: 'Paneer tossed with bell peppers and pounded coriander-chili masala.' },
       { name: 'Malai Kofta (White Gravy)', price: '₹395', diet: 'veg', desc: 'Paneer-potato dumplings in a lightly spiced cashew cream gravy.' },
       { name: 'Amritsari Chole', price: '₹340', diet: 'veg', desc: 'Chickpeas simmered in spiced Punjabi onion-tomato masala.' },
-      { name: 'Punjabi Nation Special Kofta', price: '₹340', diet: 'veg', desc: 'Vegetable kofta in house onion-tomato gravy.' },
+      { name: 'punjabi  dhabaSpecial Kofta', price: '₹340', diet: 'veg', desc: 'Vegetable kofta in house onion-tomato gravy.' },
       { name: 'Veg Kolhapuri', price: '₹335', diet: 'veg', tag: 'Spicy', desc: 'Mixed vegetables in a spiced red gravy.' },
       { name: 'Aloo Methi', price: '₹325', diet: 'veg', desc: 'Potatoes sautéed with fenugreek leaves and mild spices.' }
     ]
@@ -37,8 +37,8 @@ const MENU_CATEGORIES = [
     title: 'Non-Veg & Egg Curries',
     items: [
       { name: 'Butter Chicken', price: '₹495', diet: 'nonveg', tag: 'Popular', desc: 'Tandoor-roasted chicken in a tomato, butter, and cashew gravy.' },
-      { name: 'Punjabi Nation Special Chicken', price: '₹450', diet: 'nonveg', desc: 'House spiced chicken curry served warm for breads or rice.' },
-      { name: 'Punjabi Nation Special Mutton', price: '₹550', diet: 'nonveg', desc: 'Slow-cooked mutton in a rich spiced gravy.' },
+      { name: 'punjabi  dhabaSpecial Chicken', price: '₹450', diet: 'nonveg', desc: 'House spiced chicken curry served warm for breads or rice.' },
+      { name: 'punjabi  dhabaSpecial Mutton', price: '₹550', diet: 'nonveg', desc: 'Slow-cooked mutton in a rich spiced gravy.' },
       { name: 'Egg Masala / Egg Keema Masala', price: '₹320', diet: 'nonveg', desc: 'Boiled or minced eggs in spiced onion-tomato masala.' }
     ]
   },
@@ -804,7 +804,7 @@ function initBookingModal() {
     });
 
     lastSummaryText = [
-      'Hello Punjabi Nation (Guindy), I would like to request a table:',
+      'Hello punjabi  dhaba(Guindy), I would like to request a table:',
       `Name: ${name}`,
       `Phone: ${phone}`,
       `Date: ${formattedDate}`,

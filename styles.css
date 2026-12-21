@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PUNJABI NATION — RESTRAINED EDITORIAL DESIGN SYSTEM
+   punjabi  dhaba— RESTRAINED EDITORIAL DESIGN SYSTEM
    Palette: Deep Red (#5F1317) · Muted Mustard (#B88322) · Warm Cream (#FAF5EB)
    ========================================================================== */
 
@@ -592,33 +592,6 @@ button, input, select, textarea {
 .hero-stage > .container {
   position: relative;
   z-index: 1;
-}
-
-/* Landscape-only Contact button centered over the hero video corner mark (~93% left, ~92% top) */
-.hero-contact-pin {
-  display: none;
-}
-
-@media (orientation: landscape) {
-  .hero-contact-pin {
-    display: inline-flex;
-    position: absolute;
-    left: 93.2%;
-    top: 91.2%;
-    transform: translate(-50%, -50%);
-    z-index: 3;
-    min-width: 118px;
-    min-height: 58px;
-    padding: 12px 26px;
-    font-size: 0.9rem;
-    box-shadow: 0 4px 16px rgba(18, 5, 6, 0.45);
-  }
-}
-
-@media (orientation: portrait) {
-  .hero-contact-pin {
-    display: none !important;
-  }
 }
 
 .hero-content {
